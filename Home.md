@@ -5,7 +5,7 @@ TEI input:
 Discussion 2014-07-08 (Lausanne) David J. Birnbaum / Ronald Haentjens Dekker:
 
 * witness in each separate document
-* take the <body> element
+* take the `<body>` element
 * get rid of the hierarchy… by converting tags into ranges or milestones
 * tokenize on whitespace and punctuation
 * create normalized version
