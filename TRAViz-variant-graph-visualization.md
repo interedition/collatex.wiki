@@ -8,6 +8,7 @@ We need a new output format for the internal variant graph that CollateX produce
 
 Example:
 to be added
+blub
 
 
 
